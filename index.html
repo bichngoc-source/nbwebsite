@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Website của Ngọc Bích</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: #f4eee8; 
+            color: #5a4033;
+            font-family: 'Quicksand', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+    background-image: linear-gradient(to bottom, rgba(255,255,255,0.2), rgba(0,0,0,0.3)), 
+                      url('https://i.postimg.cc/wBXCD74G/IMG-20260105-205936.jpg'); 
+    background-size: cover;       
+    background-position: center; 
+    padding: 100px 20px;          
+    text-align: center;
+    border-bottom: 1px solid #d9b8ad;
+}
+        header h1 {
+            margin: 0;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 38px;
+            letter-spacing: 4px;
+            color: #4e342e;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        header p {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 18px;
+            color: #7d5a50;
+            margin-top: 10px;
+        }
+        nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #d9b8ad;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5a4033;
+            font-weight: bold;
+            margin: 0 15px;
+            cursor: pointer;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover {
+            color: #d9b8ad;
+        }
+
+        .container {
+            width: 95%;
+            max-width: 800px;
+            margin: 20px auto;
+        }
+
+        .box {
+            background-color: #ffffff;
+            border: 1px solid #d9b8ad;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 5px;
+            box-shadow: 3px 3px 15px rgba(0,0,0,0.03);
+        }
+
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            color: #4e342e;
+            border-bottom: 1px solid #d9b8ad;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .page { display: none; }
+        .profile-table { width: 100%; border-collapse: collapse; }
+        .profile-table td { vertical-align: top; padding: 5px; }
+
+        .audio-player { width: 100%; max-width: 250px; height: 40px; margin-top: 10px; }
+
+        input[type="text"], textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #d9b8ad;
+            background-color: #fffafb;
+            font-family: 'Quicksand', sans-serif;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 12px 30px;
+            background-color: #d9b8ad;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: bold;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NGOC BICH'S WEBSITE</h1>
+    <p>Chào mừng các bạn đến với trang web của mình</p>
+</header>
+
+<nav>
+    <a onclick="showPage('gioithieu')">GIỚI THIỆU</a>
+    <a onclick="showPage('hoatdong')">HOẠT ĐỘNG</a>
+    <a onclick="showPage('hoctap')">HỌC TẬP</a>
+</nav>
+
+<div class="container">
+
+    <div id="gioithieu" class="page" style="display: block;">
+        <div class="box">
+            <h2>Tất tần tật về mình</h2>
+            <table class="profile-table">
+                <tr>
+                    <td style="width: 40%;">
+                        <div style="height: 280px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+                          <img src="https://i.postimg.cc/pV55rwZ5/MEITU-20250501-104129545.jpg" alt="Ảnh của Bích" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                    </td>
+                    <td style="padding-left: 20px; color: #5a4033; line-height: 1.6;">
+                        <p><b>Họ và tên:</b> Nguyễn Lê Ngọc Bích</p>
+                        <p><b>Ngày sinh:</b> 03/05/2008</p>
+                        <p><b>Trường:</b> THPT Trương Định</p>
+                        <p><b>Lớp:</b> 12A6</p>
+                        <p><b>Sở thích:</b> Ngủ, đi du lịch, ngắm phong cảnh thiên nhiên</p>
+                        <hr style="border: 0; border-top: 1px solid #eee; margin: 15px 0;">
+                        <p>🌐 Facebook: <a href="https://www.facebook.com/share/1MVfhDaD4o/" style="color:#8c6a5e; text-decoration: none;">Ngọc Bích</a></p>
+                        <p>📸 Instagram: <a href="https://www.instagram.com/nbich.lee?igsh=eGR6dzkyMTE5dzht" style="color:#8c6a5e; text-decoration: none;">nbich.lee</a></p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="box">
+    <h2>Món ăn yêu thích</h2>
+    <table class="profile-table">
+        <tr>
+            <td style="width: 40%;">
+                <div style="height: 180px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+                    <img src="https://i.postimg.cc/g0hZsP3g/93dba56b-f11c-4a27-8ff4-51a94eb79e55.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </td>
+            <td style="padding-left: 20px; color: #5a4033;">
+                <p>Với mình, bánh mì là một món ăn cực kỳ quen thuộc. Mình thích cảm giác cắn một miếng bánh mì giòn rụm, phần pate béo béo hòa với đồ chua giòn giòn. Giữa bao nhiêu món ngon, bánh mì vẫn luôn là "chân ái" của mình — đến mức đôi khi mình nghĩ mình có thể ăn bánh mì cả 3 bữa trong cùng 1 ngày.</p>
+            </td>
+        </tr>
+    </table>
+</div>
+
+
+        <div class="box">
+            <div style="display: flex; flex-wrap: wrap; gap: 20px;">
+                <div style="flex: 1; min-width: 250px;">
+                    <p style="font-weight: bold; margin-bottom: 5px;">🎵 Giai điệu hay nghe</p>
+                    <audio controls class="audio-player" preload="auto">
+                        <source src="nhac.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div style="flex: 1; min-width: 250px;">
+                    <p style="font-weight: bold; margin-bottom: 5px;">📺 Video YouTube tâm đắc</p>
+                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/CyYLtdNUBgw?si=n4GBTF1YQkOokUXy" frameborder="0" allowfullscreen style="border-radius: 8px;"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="hoatdong" class="page">
+        <div class="box">
+            <h2>2025 của mình</h2>
+       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/sf8pTL74/IMG-20260106-151218.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+   
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/KvMtw5D9/IMG-20260106-151303.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/8CH5x7YK/Locket-1766552107093-50.webp" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/7YxC954z/IMG-20251108-105103.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/kXf2p7M2/IMG-20251109-102529.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/j5S5Ts0n/MEITU-20250831-125817558.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/xdRCBX7Y/Locket-1762523938057-49.webp" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/wT6t21zX/IMG-20251001-114448.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/52jWf66W/FB-IMG-1742651685512.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+   <div style="height: 200px; overflow: hidden; border-radius: 8px; border: 1px solid #d9b8ad;">
+       <img src="https://i.postimg.cc/rwz2qKzY/IMG-20250118-202421.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+   </div>
+</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="hoctap" class="page">
+        <div class="box" style="background-color: #cbb4ae; border: none; padding: 30px;">
+            <h2 style="color: #4e342e; border-bottom: 2px solid #d9b8ad;">Kế Hoạch Ôn Thi 2026</h2>
+    <p style="color: #5a4033; font-style: italic; margin-bottom: 20px;">Điền thông tin để Ngọc Bích gửi tặng bạn tài liệu phù hợp nhé! ✨</p>
+    
+    <form style="display: flex; flex-direction: column; gap: 15px;">
+        
+        <div>
+            <label style="display: block; font-weight: bold; margin-bottom: 5px;">Trường đại học mơ ước:</label>
+            <input type="text" placeholder="Ví dụ: Đại học Ngoại Thương..." style="width: 100%; padding: 10px; border: 1px solid #d9b8ad; border-radius: 5px; box-sizing: border-box;">
+        </div>
+
+        <div>
+            <label style="display: block; font-weight: bold; margin-bottom: 5px;">Mục tiêu điểm số:</label>
+            <input type="radio" id="aim8" name="aim" value="8+"> <label for="aim8" style="margin-right: 15px;"> 8+</label>
+            <input type="radio" id="aim9" name="aim" value="9+"> <label for="aim9" style="margin-right: 15px;"> 9+</label>
+            <input type="radio" id="aim10" name="aim" value="10"> <label for="aim10">Thủ khoa (10đ)</label>
+        </div>
+
+        <div>
+            <label style="display: block; font-weight: bold; margin-bottom: 5px;">Tài liệu bạn đang cần (Có thể chọn nhiều):</label>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px;">
+                <span><input type="checkbox" id="m1"> <label for="m1">Toán học</label></span>
+                <span><input type="checkbox" id="m2"> <label for="m2">Ngữ văn</label></span>
+                <span><input type="checkbox" id="m3"> <label for="m3">Tiếng Anh</label></span>
+                <span><input type="checkbox" id="m4"> <label for="m4">Lý / Hóa / Sinh</label></span>
+            </div>
+        </div>
+
+        <div>
+            <label style="display: block; font-weight: bold; margin-bottom: 5px;">Lời nhắn gửi bản thân:</label>
+            <textarea rows="3" placeholder="Ghi lại động lực của bạn tại đây..." style="width: 100%; padding: 10px; border: 1px solid #d9b8ad; border-radius: 5px; box-sizing: border-box;"></textarea>
+        </div>
+
+        <button type="submit" style="background-color: #5a4033; color: white; padding: 12px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: 10px;">
+            GỬI 
+        </button>
+
+    </form>
+</div>
+    </div>
+
+</div>
+
+<script>
+    function showPage(pageId) {
+        var pages = document.getElementsByClassName('page');
+        for (var i = 0; i < pages.length; i++) {
+            pages[i].style.display = 'none';
+        }
+        document.getElementById(pageId).style.display = 'block';
+        window.scrollTo(0,0);
+    }
+</script>
+
+</body>
+</html>
